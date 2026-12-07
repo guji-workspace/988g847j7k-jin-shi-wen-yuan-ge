@@ -1,0 +1,127 @@
+{
+ "vol": "22",
+ "pages": 236,
+ "cells": 37853,
+ "admit": 37218,
+ "rate": 98.32,
+ "body_pages": 233,
+ "body_cells": 37853,
+ "body_admit": 37218,
+ "body_rate": 98.32,
+ "pending": 635,
+ "pending_body": 635,
+ "pending_top": [
+  [
+   "库 unsure",
+   289
+  ],
+  [
+   "occluded",
+   177
+  ],
+  [
+   "group_flow_disagree",
+   71
+  ],
+  [
+   "group_flow_abstain",
+   55
+  ],
+  [
+   "库里没有这个字",
+   37
+  ],
+  [
+   "护栏:conflict",
+   4
+  ],
+  [
+   "护栏:never_match",
+   2
+  ]
+ ],
+ "pending_body_top": [
+  [
+   "库 unsure",
+   289
+  ],
+  [
+   "occluded",
+   177
+  ],
+  [
+   "group_flow_disagree",
+   71
+  ],
+  [
+   "group_flow_abstain",
+   55
+  ],
+  [
+   "库里没有这个字",
+   37
+  ],
+  [
+   "护栏:conflict",
+   4
+  ],
+  [
+   "护栏:never_match",
+   2
+  ]
+ ],
+ "anchor": {
+  "(True, 'pin')": 229,
+  "(False, 'ngram')": 7
+ },
+ "not_anchored_body": [
+  [
+   1,
+   "候选太少（0），锚不住"
+  ],
+  [
+   37,
+   "候选太少（6），锚不住"
+  ],
+  [
+   136,
+   "候选太少（0），锚不住"
+  ],
+  [
+   137,
+   "候选太少（6），锚不住"
+  ],
+  [
+   138,
+   "候选太少（0），锚不住"
+  ],
+  [
+   139,
+   "页钉位（0291-1481 291-370b h0）后对不上"
+  ],
+  [
+   182,
+   "候选太少（6），锚不住"
+  ]
+ ],
+ "low_body_pages": [
+  [
+   2,
+   46,
+   150
+  ],
+  [
+   139,
+   37,
+   169
+  ]
+ ],
+ "page_gate": {
+  "True": 235,
+  "False": 1
+ },
+ "page_gate_reject": [
+  1
+ ],
+ "special_pages": {}
+}

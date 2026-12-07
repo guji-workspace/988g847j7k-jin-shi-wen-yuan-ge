@@ -1,0 +1,69 @@
+⚠️ 同字对照切坏检测：认不出书（工作区 /home/user/work/ws_jin，id 988g847j7k）不在 SELFCHECK_BOOKS 里，按殿本口径跑（clip_edge_ink 0、查带框）；写本书这样会把长笔伸出格报成 CLIP，跑前给 -w <书仓>
+# 切分核查 14
+
+- 产物根 `/home/user/work/sandbox/prod_jin`；页 全部
+- 处置计数（按列）：需钉子 29，cv丢笔 13，原因码·看图 5，公用清格 2
+- 逐格 flags：FOR 71，Lv 59，CLIP 45，BLEED 36，MERGED 10，Lh 2，Fpatch 2
+- 版式格数同、编号不同（判过）：0 列
+- 需看图列缩略图 47 列：`需看图_*.png`；各项检查原表在 `筛查/`
+
+## 钉子未生效／格号不符／版式不符／需钉子／已钉复核／原因码看图
+
+- 14:132:5 cv丢笔：夹注半格宽 20a×0.24 21a×0.6 本册半格宽 94px 字块格高离群 格4 高 110＝1.88×中位 58 17a字框外丢墨 墨 581px bbox [31, 1930, 50, 1984] 6a字框外丢墨 墨 588px bbox [31, 671, 46, 731] 清界行抹笔 bbox [179, 2144, 193, 2187] 清界行抹笔 bbox [179, 1931, 195, 1953] 清界行抹笔 bbox [179, 864, 193, 884] 漏切mid[31, 1930, 50, 1984] 漏切mid[31, 1047, 45, 1066] 漏切mid[32, 1029, 52, 1044] 漏切mid[31, 951, 55, 965] 对位串错(pair,page) nnnNNNnnnNnnnn 4A5 5A6
+- 14:132:6 cv丢笔：字块格高离群 格18 高 60＝1.85×中位 32 9a字框外丢墨 墨 516px bbox [37, 1062, 84, 1092] 6a字框外丢墨 墨 525px bbox [37, 687, 64, 723] 清界行抹笔 bbox [232, 1830, 246, 1851] 清界行抹笔 bbox [232, 1053, 245, 1079] 漏切mid[37, 1030, 84, 1092] 漏切mid[37, 953, 77, 973] 漏切mid[37, 844, 72, 863] 漏切mid[37, 687, 64, 723] 漏切mid[37, 536, 54, 555] 对位串错(pair,page) NNnnnnnnnnn 16A6 18A5 19A6
+- 14:132:2 cv丢笔：字块格高离群 格21 高 89＝2.34×中位 38 字块格高离群 格8 高 68＝1.79×中位 38 字块格高离群 格2 高 68＝1.79×中位 38 清界行抹笔 bbox [15, 773, 31, 794] 漏切mid[31, 1884, 57, 1896] 漏切mid[31, 739, 44, 755] 漏切mid[31, 511, 54, 524] 对位串错(pair,page) nnnnnnNNNnn -2A5 -1A5 2A6 6A6 7A6 20A6
+- 14:1:6 cv丢笔：17a字框外丢墨 墨 1090px bbox [37, 1938, 61, 2024] 清界行抹笔 bbox [18, 2049, 37, 2069] 清界行抹笔 bbox [246, 1992, 263, 2065] 清界行抹笔 bbox [250, 1220, 267, 1241] 漏切mid[37, 2056, 61, 2084] 漏切mid[37, 1898, 57, 1918] 漏切head[229, 1412, 246, 1433] 漏切head[210, 1314, 246, 1351] 对位串错(pair,page) nnnnn 15A5 16aA6 17aA5 18aA5
+- 14:132:4 cv丢笔：17a字框外丢墨 墨 766px bbox [23, 1897, 48, 1957] 漏切mid[23, 1897, 48, 1957] 漏切mid[23, 502, 41, 518] 对位串错(pair,page) nnNNnnnnnNn 7A5 8A6 16A5 18A5 20A5 21A6 4aA6 17aA6
+- 14:2:3 cv丢笔：6bCLIP 6aCLIP 3CLIP 8字框外丢墨 墨 555px bbox [20, 1088, 39, 1147] 8字框外丢墨 墨 609px bbox [23, 997, 38, 1081] 7字框外丢墨 墨 427px bbox [26, 863, 39, 926] 3Lv 3FOR 4Lv 4FOR 5FOR 7FOR 11FOR 17FOR
+- 14:132:3 cv丢笔：字块格高离群 格16 高 104＝1.66×中位 62 5a字框外丢墨 墨 904px bbox [22, 507, 36, 604] 漏切mid[12, 2122, 45, 2217] 20Lv 对位串错(pair,page) nnnnNNnnnnnNN 4A6 7A6 8A5 16A6 17A6 18A5 21A6
+- 14:1:4 cv丢笔：8a字框外丢墨 墨 1117px bbox [38, 817, 55, 911] 7a字框外丢墨 墨 599px bbox [38, 762, 60, 809] 清界行抹笔 bbox [240, 1411, 256, 1431] 清界行抹笔 bbox [238, 1182, 259, 1227] 漏切mid[38, 1118, 59, 1150] 对位串错(pair,page) nnnn 9A5 7aA5 8aA5 10aA6
+- 14:2:4 cv丢笔：4bCLIP 4aCLIP 夹注半格宽 4a×0.63 4ab 差0.36 本册半格宽 94px 格高对整页 列×1.203  本页格高 123px 4a字框外丢墨 墨 1341px bbox [157, 448, 179, 573] 5FOR 8FOR 4aFOR 4bFOR 7bFOR 对位串错(pair,page) nNnnnnnnnnnnn 4bA6
+- 14:2:7 cv丢笔：字块过高×1.37 3 字块高 141px 格高 103px seal_region 清界行抹笔 bbox [170, 984, 186, 1004] 清界行抹笔 bbox [169, 903, 188, 936] 清界行抹笔 bbox [169, 835, 186, 872] 3FOR 4FOR 5FOR 6FOR 9FOR 11FOR 对位串错(run,page) BBBBBBBBBBBBbOOOOOOOO
+- 14:131:2 cv丢笔：9CLIP 字块过高×1.71 4 字块高 161px 格高 94px seal_region 清界行抹笔 bbox [18, 1467, 33, 1491] 漏切tail[38, 1432, 78, 1474] -1FOR 1FOR 2FOR 3FOR 4FOR -2BLEED 5BLEED 6aBLEED 6bBLEED 对位串错(pair,page) nnnnnnnnnnnnnnnnn
+- 14:6:8 cv丢笔：清界行抹笔 bbox [180, 232, 197, 261]
+- 14:1:5 cv丢笔：清界行抹笔 bbox [35, 1127, 72, 1147]
+- 14:16:2 需钉子：16MERGED 11CLIP 11MERGED 9CLIP 9MERGED 格高对整页 列×1.2  本页格高 90px 字块过高×2.7 16 字块高 321px 格高 119px boundary_ink 字块过高×2.84 11 字块高 312px 格高 110px boundary_ink 字块过高×1.9 9 字块高 217px 格高 114px rule_bar,wide_gap,off_center,boundary_ink 字块格高离群 格16 高 321＝1.95×中位 164 字块格高离群 格11 高 312＝1.90×中位 164 2Lv 9Lv 11Lv
+- 14:16:4 需钉子：21MERGED 18CLIP 11CLIP 字块格高离群 格21 高 597＝6.42×中位 93 格高离群 21×6.69 漏切head[32, 566, 51, 580] 漏切head[32, 415, 52, 427] 7Lv 9Lv 10Lv 11Lv 12Lv 13Lv 15Lv
+- 14:131:3 需钉子：字内落缝 9|10 缝 3px，+31px 处有 10px 宽缝（线挪到页 y≈1120／列图 1054）；同段窄缝线 7|8@页 y≈920／列图 857、8|9@页 y≈994／列图 929、10|11@页 y≈1165／列图 1099、11|12@页 y≈1276／列图 1210 字内落缝 7|8 缝 0px，+22px 处有 8px 宽缝（线挪到页 y≈943／列图 879）；同段窄缝线 8|9@页 y≈994／列图 929、9|10@页 y≈1089／列图 1023、10|11@页 y≈1165／列图 1099、11|12@页 y≈1276／列图 1210 字内落缝 3|4 缝 3px，-30px 处有 12px 宽缝（线挪到页 y≈478／列图 418）；同段窄缝线 2|3@页 y≈448／列图 388、4|5@页 y≈611／列图 551、5|6@页 y≈727／列图 667 字内落缝 2|3 缝 0px，+30px 处有 12px 宽缝（线挪到页 y≈478／列图 418）；同段窄缝线 3|4@页 y≈508／列图 448、4|5@页 y≈611／列图 551、5|6@页 y≈727／列图 667 19CLIP 13CLIP 10CLIP 格高对整页 列×0.888  本页格高 107px 字块过高×1.36 2 字块高 106px 格高 78px seal_region 字块格高离群 格11 高 135＝1.71×中位 79 格高离群 21×3.76 漏切tail[46, 2127, 174, 2225] 8FOR 9FOR
+- 14:16:5 需钉子：13CLIP 5CLIP 4CLIP -2CLIP -2Lv 1Lv 2Lv 3Lv 4Lv 5Lv 6Lv 7Lv 8Lv 9Lv
+- 14:16:1 需钉子：字内落缝 4|5 缝 0px，+30px 处有 19px 宽缝（线挪到页 y≈660／列图 587） 夹注半格宽 7a×1.85 7b×0.45 7ab 差0.61 本册半格宽 94px -1FOR 1FOR 4Fpatch 劈字弱 -1|1 切割量 319px 4BLEED 对位串错(pair,page) nnnnnnnNnnnnnnnn -1A5 1A5 2A5 3A5 6A6 8A5
+- 14:2:1 需钉子：8CLIP 7CLIP 2CLIP 格高对整页 列×1.179  本页格高 123px 3FOR 4FOR 5FOR 7Lv 8Lv 9Lv 10Lv 11Lv 对位串错(pair,page) nnnnnnnnnnn 1A3
+- 14:1:2 需钉子：5CLIP -1CLIP -1FOR 10BLEED 对位串错(pair,page) nnnnnnnnnnnNnnnn -1A6 1A5 2A6 3A6 4A5 5A5 6A6 10A6 11A5
+- 14:1:7 需钉子：漏切mid[28, 1705, 51, 1745] 漏切mid[187, 1453, 210, 1481] 漏切mid[172, 1317, 210, 1350] 漏切mid[35, 1201, 64, 1215] 对位串错(pair,page) nnnn 10A5 16A6 17A5 11aA5
+- 14:131:6 需钉子：字内落缝 6|7 缝 0px，-40px 处有 20px 宽缝（线挪到页 y≈808／列图 735） 字内落缝 3|4 缝 5px，-50px 处有 12px 宽缝（线挪到页 y≈409／列图 335）；同段窄缝线 1|2@页 y≈217／列图 143、2|3@页 y≈317／列图 243 字内落缝 2|3 缝 0px，+34px 处有 15px 宽缝（线挪到页 y≈351／列图 277）；同段窄缝线 1|2@页 y≈217／列图 143、3|4@页 y≈459／列图 385 字内落缝 1|2 缝 3px，+26px 处有 39px 宽缝（线挪到页 y≈243／列图 169）；同段窄缝线 2|3@页 y≈317／列图 243、3|4@页 y≈459／列图 385 5bCLIP 5aCLIP 3CLIP 2CLIP 1CLIP 夹注半格宽 5a×0.67 本册半格宽 94px 格高对整页 列×1.252  本页格高 107px 漏切tail[103, 1385, 140, 1426] 5aFOR 1BLEED
+- 14:16:7 需钉子：10MERGED 4CLIP 4MERGED 字块过高×16.39 10 字块高 1295px 格高 79px rule_bar,wide_gap,boundary_ink 字块过高×3.9 4 字块高 312px 格高 80px boundary_ink 字块格高离群 格10 高 1295＝6.30×中位 206 2Lv 3Lv 4Lv 10Lv 对位串错(pair,page) nnnn 2A6 3A6 4A6
+- 14:1:1 需钉子：字块格高离群 格12 高 139＝1.77×中位 78 2BLEED 对位串错(pair,page) nnnnnnnNnnnnnn -2A6 1A6 2A6 4A6 5A6 9A5 10A6 11A5 12A5
+- 14:131:7 需钉子：11bCLIP 11aCLIP 3CLIP 夹注半格宽 4a×1.44 本册半格宽 94px 格高对整页 列×0.897  本页格高 107px 格高离群 21×5.86 漏切tail[125, 1908, 215, 1998] 5FOR 13FOR 7bFOR 2BLEED 14BLEED 15BLEED 对位串错(pair,page) nnnnnnnnnnnnnnnnnnnnnn
+- 14:128:5 需钉子：对位串错(pair) nnnNnnnn 字块过高×1.43 -2 字块高 120px 格高 84px -2FOR 5FOR -2A6 1A5 3A6 4A6 5A6 6A5
+- 14:131:4 需钉子：字内落缝 3|4 缝 0px，-42px 处有 9px 宽缝（线挪到页 y≈483／列图 387）；同段窄缝线 1|2@页 y≈286／列图 191、2|3@页 y≈403／列图 307 8CLIP 5CLIP 3MERGED 1MERGED 格高对整页 列×1.243  本页格高 107px 1FOR 2FOR 3FOR 4FOR 3BLEED 5BLEED 7BLEED 8BLEED
+- 14:131:5 需钉子：6CLIP 5MERGED 4CLIP 3CLIP 3MERGED 劈字中 3|4 切割量 433px 漏切head[76, 18, 138, 36] 3FOR 4FOR 5FOR 3BLEED 6BLEED 8aBLEED 9aBLEED
+- 14:16:6 需钉子：夹注半格宽 2b×1.4 本册半格宽 94px 字块格高离群 格1 高 95＝7.92×中位 12 9Lh 对位串错(pair,page) nnnNNNnnn -2A5 -1A5 1A5 2aA5 2bA5
+- 14:2:2 需钉子：9bCLIP 9aCLIP 6bCLIP 6aCLIP 2FOR 3Lv 4Lv 4FOR 6aFOR 9aFOR 对位串错(pair,page) nnnnnnnnnnnnnn 5A3 8aA6 9bA6
+- 14:6:7 需钉子：字内落缝 1|2 缝 4px，+49px 处有 24px 宽缝（线挪到页 y≈391／列图 317） 对位串错(pair) nnnN 1FOR -1A6 1A5 2A6
+- 14:50:7 需钉子：字内落缝 8|9 缝 2px，-48px 处有 23px 宽缝（线挪到页 y≈1062／列图 995） 对位串错(pair) OOOROObbbOOOOOObOoOO 7A9 8A9 9A6
+- 14:50:8 需钉子：字内落缝 19|20 缝 5px，-22px 处有 21px 宽缝（线挪到页 y≈2336／列图 2267） 字块格高离群 格20 高 187＝2.01×中位 93 格高离群 20×1.76 19BLEED 20A6
+- 14:50:3 需钉子：对位串错(split) OOOOBNOOROOObnO 16CLIP 16A9 17A9
+- 14:50:6 需钉子：字内落缝 9|10 缝 0px，-36px 处有 31px 宽缝（线挪到页 y≈1210／列图 1141）；同段窄缝线 7|8@页 y≈997／列图 928、8|9@页 y≈1105／列图 1036 字块格高离群 格10 高 164＝1.73×中位 95 17A9
+- 14:6:6 需钉子：对位串错(pair) nnn 漏切tail[13, 2468, 43, 2476] 1A6 3A6
+- 14:6:3 需钉子：字块格高离群 格3 高 45＝4.09×中位 11 漏切head[11, 200, 38, 240] 漏切head[11, 58, 44, 147] 9Lh 3A5
+- 14:131:8 需钉子：9aCLIP 3CLIP 1Lv 2Lv 3Lv 3FOR 4Lv 4FOR 5Lv 8Lv 8FOR 9aLv 10aLv 11aLv
+- 14:2:8 需钉子：9CLIP 字块过高×1.36 9 字块高 135px 格高 99px boundary_ink 10FOR 1BLEED 对位串错(pair,run,page) bbbbbbbbbbbbOOOOOOOOO
+- 14:6:4 需钉子：漏切tail[181, 295, 196, 323] -1A5 1A6
+- 14:2:5 需钉子：8aCLIP 格高对整页 列×1.138  本页格高 123px 4FOR 7FOR 9Lv 9FOR 3aFOR 6bFOR 8aLv 8aFOR 8bFOR 10aFOR 11BLEED 对位串错(pair,page) nnnnnnnnnnnnNnn
+- 14:51:8 需钉子：字块格高离群 格21 高 146＝1.62×中位 90
+- 14:131:1 原因码·看图：-1FOR 1FOR 5FOR 6FOR 7FOR 对位串错(pair,page) nnnnnnnnnnnnnn -2A5 -1A5 1A5 2A5 3A5 4A5 5A5 6A5
+- 14:132:8 原因码·看图：对位串错(pair,page) nnnnnn 4A5 5A6 6A5 7A5 8A5 9A5
+- 14:132:7 原因码·看图：5A6 7A5 9A6
+- 14:132:1 原因码·看图：-1A6 1A6
+- 14:6:1 原因码·看图：-2A5
+
+## 弹性 DP 无解（空栏列）
+
+- ⚠️ 册 14：8 列「弹性 DP 无解」（页 16,128），书层没写 `row_segment.blank_column_grid: true`：空栏列的旧产物不会自动重切。是空栏页就写上它（或 page_kinds 标 cover）再从 row_segment `--force` 重跑；不是空栏的看图钉。
+
+## ○对位（不归切分，交对位／参校）
+
+- 无
+
+结论：有 29 列要处理（钉子未生效、格号不符、版式不符或需钉子）
+
