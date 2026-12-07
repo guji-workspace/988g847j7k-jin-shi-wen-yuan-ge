@@ -6,58 +6,57 @@ ws_repo: guji-workspace/988g847j7k-jin-shi-wen-yuan-ge
 project: WYG 文渊阁
 goal: 先行册借库首跑（1f）到第一步出口；用户 2026-12-07 定「后二十史尽量推进开书」（前四史不碰）
 pilot_vols: [01, 03, 14, 22]        # 先行册（目录／本纪／表／列传各一），12-04 开书会话暂定，待用户确认
-vols: {total: 30, registered: "01,03,14,22", pilot: "01,03,14,22", pages: 1594}   # 页数为 Commons 页；registered＝R2 页表 r001（2026-12-07 `guji source list` 实查）
+vols: {total: 30, registered: "全部 30 册", pilot: "01,03,14,22", pages: 1594}   # 页数为 Commons 页；先行册 12-04 登记 r001，其余册 2026-12-07 WYG-B 登记 r001（用户 12-07 授权）
 source:
   root: commons
   files: ["Commons 文淵閣四庫全書 0290、0291冊.djvu"]
-  note: "先行册页表 r001 已在 R2，2026-12-07 `guji source pull` 拉通；其余册未登记（登记要用户点头）"
+  note: "2026-12-07 用 open-guji-cv Actions run 47299661188 的取图 artifact（sha1 核过）重做 detect＋mk_splits，先行册与 R2 已登记的逐页一致（序号、裁框全同），再登记其余册；拆页表备份在 开书包/"
 reference: {source: "殆知阁 daizhige 0290-0291.jsonl，只取书目「金史」", file: corpus/jin_wyg_daizhige.txt, line_is_column: true, accuracy: "未测"}
-pins: {cv: "0.10.31", groups: "wenyuange@7", corpus: null, code: null}   # corpus 钉号（corpus: 1＝b37＋书库 v1）未做：要写中心库
+pins: {cv: "0.10.31", groups: "wenyuange@7", corpus: "1（底库 b37＋书库 v1，2026-12-07 corpus init --base 37＋各册 corpus pin，verify 干净）", code: null}
 glyph_borrow: [glyphlib-wyg-v1]
 approvals:
   开书: "用户 2026-12-04：二十四史全部开书；建仓、书仓内开书操作已授权"
   推进: "用户 2026-12-07：后二十史尽量推进开书（前四史不碰）"
-  未授权: "本书 guji db push、R2 其余册登记、COS 书影上传、产物包上传／标 main、book-text／book-index、GUJI_ALLOW_NO_EVENTS=1 正式跑"
+  推库登记: "用户 2026-12-07：各组推中心库、登记 R2、传 COS 全都同意；guji-workspace 下 PR 直接合并"
+  未授权: "产物包上传／标 main、book-text／book-index、GUJI_ALLOW_NO_EVENTS=1 正式跑"
 steps:
   1a: {book_index: {status: done, note: "12-04 开书会话建；本次未复查 book-index"}}
   1b:
     ws_repo: {status: done, on: 2026-12-04}
-    db_init: {status: done, note: "2026-12-07 读令牌 db pull 实查：中心库有工作区 988g847j7k（books/ 先行 4 册 yaml、config/book_defaults.yaml、corpus/ 整理本＋page_pins.jsonl、workspace.yaml）"}
+    db_init: {status: done, note: "12-04 已建（2026-12-07 实查有先行 4 册 yaml、整理本、page_pins）；2026-12-07 推全书 30 册 yaml、语料清单、workspace.yaml"}
     code_k1: {status: skipped, note: "先用组层 wenyuange@7"}
     jobs_registry: {status: pending, note: "WS_REPOS 登记或每张单带 --ws-repo；走任务库前做"}
   1c:
     commons_sha1: {status: done, on: 2026-12-04}
     vol_split: {status: done, file: tools/vols_plan.json, note: "30 册草稿，按卷边界约 50 Commons 页一册"}
-    source_register: {status: partial, note: "先行 4 册 r001 已登记；其余 26 册未登记（要用户点头）"}
-    cos_tier: {status: pending, note: "对外上传，未授权"}
+    source_register: {status: done, note: "先行 4 册 12-04 登记；其余 26 册 2026-12-07 登记 r001"}
+    cos_tier: {status: done, note: "2026-12-07 全书 30 册补页面范围旁车（pagemeta），cos-tier 1600 宽 1-bit 无损 WebP 传 COS srcbw 并记账，cos-check 每册线上抽 5、IoU 抽 3 都过（--iou-min 0.85，书配置 cos_iou_min 0.87）；凭据取自 guji-dev-secret（用户 12-07 同意）"}
   1d:
     reference: {status: done}
     page_pins: {status: done, note: "全书已钉，先行册 yaml 挂 align_ref.page_pins；借库首跑页钉位生效见 1f.anchor"}
-    corpus_pins: {status: pending, note: "册 yaml 未写 corpus: 1，未 corpus pin（写中心库，未授权）"}
+    corpus_pins: {status: done, note: "2026-12-07 全书各册 corpus: 1，已推中心库"}
     layout_slots: {status: pending, note: "小注少，非第一优先"}
   1e:
     layout: {status: done, file: layout_profile.yaml}
-    page_kinds: {status: partial, note: "表册、目录册已声明 table／roster；2026-12-07 首跑发现册中夹的书衣页（校官页）与透墨卷首页未声明，见体检单「借库首跑」"}
+    page_kinds: {status: done, note: "2026-12-07 全书各册写册 yaml：table／roster 按 pageprofile（与先行册 12-04 草稿逐册一致），新增 cover＝册中夹的实体册书衣页（拆页无版框单页），已推中心库；表册里非全空的表页、透墨卷首页仍待看图补"}
     checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（用户 12-04 定）"}
   1f:
     borrow_run:
-      status: partial
+      status: done
       on: 2026-12-07
       how: "本机沙箱（cv 0.10.31 按册钉版本，wenyuange@7，借 glyphlib-wyg-v1 只读副本；GUJI_PRODUCTS_DIR／GLYPH_DB／FEEDBACK_DIR 指沙箱，AUTO_BACKFILL=0、AUTO_ONLINE_LISTS=0，--no-pack）；未存包、未入库、未标 main"
       vols:
-        "01": {status: pending, note: "本轮没跑到"}
+        "01": {role: 目录／御制, pages: 208, cells: 22829, admit_rate: "96.43%", body_rate: "98.67%", pending: 816, seg_need_pin_cols: 160, not_anchored_pages: 3, exit_rate_ok: true}
         "03": {role: 本纪, pages: 213, cells: 34409, admit_rate: "98.81%", body_rate: "98.81%", pending: 409, seg_need_pin_cols: 106, not_anchored_pages: 4, exit_rate_ok: true}
-        "14": {status: pending, note: "本轮没跑到"}
+        "14": {role: 表, pages: 224, cells: 933, admit_rate: "54.45%", body_rate: "54.45%", pending: 425, seg_need_pin_cols: 29, not_anchored_pages: 15, exit_rate_ok: false}
         "22": {role: 列传, pages: 236, cells: 37853, admit_rate: "98.32%", body_rate: "98.32%", pending: 635, seg_need_pin_cols: 99, not_anchored_pages: 7, exit_rate_ok: true}
-      exit_check: "见各册 exit_rate_ok；切分错与快审未过，第一步出口未到"
+      exit_check: "非表册放行率两条都过，表册没过（见 exit_rate_ok）；切分错与快审未过，第一步出口未到"
     seg_check: {status: done, note: "`guji seg check` 各册需钉子列数见上；零散，未见整册成片"}
     glyph_review: {status: pending, note: "四种快审页快审要人（每册约 1–2 小时）"}
-    ingest_rerun: {status: pending, note: "快审入库、重跑要写中心库，未授权"}
+    ingest_rerun: {status: pending, note: "等快审"}
     book_text_entry: {status: pending}
 dashboard:
-  where: 1f 借库首跑（沙箱）部分完成，等用户授权入库与快审
+  where: 1f 借库首跑（沙箱）完成；全书册登记、册配置、语料钉号已进中心库；下一步先行册快审
   block:
-    - "本书 guji db push（含 corpus 钉号、页型补声明）未授权"
-    - "先行册快审要人"
-    - "COS 书影上传未授权"
-  note: "workspace.yaml 里 glyph_lib.auto_backfill 仍是 true（中心库同），与用户 12-04 口径「auto_backfill 关」不符；改要推库，等授权一并改。沙箱跑时用 GUJI_AUTO_BACKFILL=0 压住。"
+    - "先行册快审要人（每册约 1–2 小时）"
+  note: "workspace.yaml 的 glyph_lib.auto_backfill 原为 true，与用户 12-04 口径不符，2026-12-07 改 false 并推中心库。"
