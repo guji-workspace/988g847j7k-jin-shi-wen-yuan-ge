@@ -56,6 +56,7 @@ steps:
     ingest_rerun: {status: pending, note: "等快审"}
     book_text_entry: {status: pending}
 dashboard:
+  policy: "第二步全自动接力（Sheldon 12-07 契约）：G1 后 正式跑→推包→标 main→出首批快审页，不再等用户点头；标 main 是默认操作；上站（G2）才问"
   where: 1f 借库首跑（沙箱）完成；全书册登记、册配置、语料钉号已进中心库；下一步先行册快审
   block:
     - "先行册快审要人（每册约 1–2 小时）"
